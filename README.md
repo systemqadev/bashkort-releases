@@ -6,7 +6,7 @@
 
 Скачайте файл и установите его:
 
-**[bashkort-1.33.0.apk](https://github.com/systemqadev/bashkort-releases/raw/main/bashkort-1.33.0.apk)** (81 МБ, версия 1.33.0)
+**[bashkort-1.34.0.apk](https://github.com/systemqadev/bashkort-releases/raw/main/bashkort-1.34.0.apk)** (81 МБ, версия 1.34.0)
 
 При установке Android спросит разрешение ставить приложения из этого источника — это нормально для файла, скачанного не из магазина. Если приложение уже стоит, оно обновится поверх, прогресс сохранится.
 
@@ -16,4 +16,4 @@
 
 ## В браузере, без установки
 
-[bashkort.pages.dev](https://bashkort.pages.dev)
+[bashkort.pro](https://bashkort.pro)
